@@ -1,0 +1,16 @@
+{
+  "displayName": "变体分析",
+  "shortDescription": "查找已知漏洞或缺陷的代码变体",
+  "longDescription": "将一个已知缺陷转化为结构化的变体搜索。对根本原因建模，使用适当的静态分析工具搜索完全匹配和泛化变体，并通过可复现的证据分诊候选项。",
+  "developerName": "Trail of Bits；由 WestSen2 移植到 Kimi",
+  "tryPrompts": [
+    "分析这个已修复缺陷的根本原因，并在仓库中搜索泛化变体。",
+    "根据这个漏洞制定变体分析计划，并用证据分诊所有匹配项。"
+  ],
+  "skillOverrides": {
+    "variant-analysis": {
+      "displayName": "变体分析",
+      "description": "查找已知漏洞或缺陷的代码变体"
+    }
+  }
+}

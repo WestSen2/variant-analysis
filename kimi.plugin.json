@@ -1,0 +1,38 @@
+{
+  "$schema": "https://catalog.msh.team/misc/kimi.plugin.schema.json",
+  "name": "variant-analysis",
+  "version": "0.1.0",
+  "description": "Abstract the root cause of a known bug, search for exact and generalized code variants, and triage the findings.",
+  "keywords": [
+    "variant analysis",
+    "CodeQL",
+    "Semgrep",
+    "vulnerability research",
+    "static analysis"
+  ],
+  "author": "Trail of Bits; Kimi port by WestSen2",
+  "license": "CC-BY-SA-4.0",
+  "skillInstructions": "",
+  "interface": {
+    "displayName": "Variant Analysis",
+    "shortDescription": "Find code variants of a known vulnerability or bug",
+    "longDescription": "Turn one known bug into a structured variant hunt. Model the root cause, search for exact and generalized variants using appropriate static-analysis tools, and triage findings with reproducible evidence.",
+    "developerName": "Trail of Bits; Kimi port by WestSen2",
+    "websiteURL": "https://github.com/trailofbits/skills/tree/main/plugins/variant-analysis/skills/variant-analysis",
+    "iconUrl": "",
+    "category": "DEVELOPER",
+    "defaultLocale": "en-US",
+    "locales": "./locales/",
+    "tryPrompts": [
+      "Analyze the root cause of this fixed bug and search the repository for generalized variants.",
+      "Build a variant-analysis plan from this vulnerability and triage any matches with evidence."
+    ],
+    "skillOverrides": {
+      "variant-analysis": {
+        "displayName": "Variant Analysis",
+        "description": "Find code variants of a known vulnerability or bug"
+      }
+    }
+  },
+  "skills": "./skills/"
+}
